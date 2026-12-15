@@ -69147,7 +69147,7 @@
       "market": {
         "quote": {
           "date": "2026-12-15",
-          "time": "15:05:00",
+          "time": "15:08:30",
           "price": 77.83,
           "previous": 78.15,
           "open": 77.08,
@@ -70616,9 +70616,9 @@
         }
       },
       "status": "market_only",
-      "sourceSHA256": "a08302a61a651a693fae8b7504003f77ee39acb4c869d56291f5f14cfcab62ca",
-      "sourceReceivedAt": "2026-12-15T07:05:11.358Z",
-      "archivedAt": "2026-12-15T07:05:15.527Z",
+      "sourceSHA256": "ad7742a2f1c54e3227e920eaddfb770b6622b4e94c55ee89b1ddbe42160fdf0d",
+      "sourceReceivedAt": "2026-12-15T07:08:36.321Z",
+      "archivedAt": "2026-12-15T07:08:41.309Z",
       "report": "briefings/2026-12-15/post.html",
       "reason": "当日账户未建立，执行存在缺口；仅恢复行情，不补造成交。",
       "execution": {
@@ -70653,5 +70653,5 @@
     }
   },
   "acceptedThrough": "2026-10-08",
-  "updatedAt": "2026-12-15T07:05:15.764Z"
+  "updatedAt": "2026-12-15T07:08:41.546Z"
 }
